@@ -1,8 +1,8 @@
 class Powerbar < Formula
-  desc "Live charger, system and battery power for MacBooks, with a menu bar plugin"
+  desc "Live charger, system and battery power, CPU, memory and swap for MacBooks"
   homepage "https://github.com/tackleit-app/powerbar"
-  url "https://github.com/tackleit-app/powerbar/releases/download/v0.1.0/powerbar-0.1.0.tar.gz"
-  sha256 "4b98b1c3d3ad8115fcccd975eb6409eacd560a69304d0273b45638ef3d9a56b2"
+  url "https://github.com/tackleit-app/powerbar/releases/download/v0.2.0/powerbar-0.2.0.tar.gz"
+  sha256 "de3f569f817c41dde0408f0a804a6077185d7658b570b95c0c40213934a09785"
   license "MIT"
   head "https://github.com/tackleit-app/powerbar.git", branch: "main"
 
